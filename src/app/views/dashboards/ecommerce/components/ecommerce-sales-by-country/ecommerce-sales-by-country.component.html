@@ -1,0 +1,25 @@
+<div class="card">
+  <div class="card-header">
+    <div class="d-flex align-items-center">
+      <h5 class="card-title text-black mb-0">Sales by Country</h5>
+    </div>
+  </div>
+
+  <div class="card-body">
+    <div id="sales-country" class="apex-charts">
+      <apx-chart
+        [chart]="salesCountry.chart!"
+        [series]="salesCountry.series!"
+        [xaxis]="salesCountry.xaxis!"
+        [yaxis]="salesCountry.yaxis!"
+        [colors]="salesCountry.colors!"
+        [plotOptions]="salesCountry.plotOptions!"
+        [grid]="salesCountry.grid!"
+        [fill]="salesCountry.fill!"
+        [dataLabels]="salesCountry.dataLabels!"
+        [tooltip]="salesCountry.tooltip!"
+        [legend]="salesCountry.legend!"
+      />
+    </div>
+  </div>
+</div>

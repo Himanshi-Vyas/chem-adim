@@ -1,0 +1,40 @@
+<div class="card">
+  <div class="card-header">
+    <div class="d-flex align-items-center">
+      <h5 class="card-title text-black mb-0">Sales Overview</h5>
+
+      <div class="ms-auto" ngbDropdown>
+        <button
+          ngbDropdownToggle
+          class="btn btn-sm bg-light border dropdown-toggle fw-medium text-black"
+          type="button"
+          data-bs-toggle="dropdown"
+          aria-haspopup="true"
+          aria-expanded="false"
+        >
+          This Month<i class="mdi mdi-chevron-down ms-1 fs-14"></i>
+        </button>
+        <div ngbDropdownMenu class="dropdown-menu dropdown-menu-end">
+          <a class="dropdown-item" href="javascript:void(0);">This Month</a>
+          <a class="dropdown-item" href="javascript:void(0);">Last Month</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card-body">
+    <div id="sales-overview" class="apex-charts">
+      <apx-chart
+        [series]="salesChart.series!"
+        [chart]="salesChart.chart!"
+        [plotOptions]="salesChart.plotOptions!"
+        [fill]="salesChart.fill!"
+        [colors]="salesChart.colors!"
+        [dataLabels]="salesChart.dataLabels!"
+        [grid]="salesChart.grid!"
+        [xaxis]="salesChart.xaxis!"
+        [legend]="salesChart.legend!"
+      />
+    </div>
+  </div>
+</div>

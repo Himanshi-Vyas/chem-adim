@@ -1,0 +1,55 @@
+<breadcrumb [title]="'Pages'" [subtitle]="'FAQs'" />
+
+<div clsas="row">
+  <div class="col-xxl-12">
+    <div class="profile-container p-5">
+      <div class="justify-content-center align-content-center text-center">
+        <p class="fs-14 mb-0 text-white fw-medium">FAQs</p>
+        <h3 class="mb-0 fs-26 text-white">Frequently Asked Questions</h3>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="row">
+  <div class="col-xxl-12">
+    <div class="card">
+      <div class="card-body">
+        <div class="row mt-4">
+          <div class="col-xl-6">
+            <div class="p-2">
+              @for (item of faqSection.slice(0, 4); track $index) {
+                <div class="mb-3">
+                  <div class="faq-icon-box bg-primary-subtle">
+                    <i
+                      [attr.data-feather]="item.icon"
+                      class="fea icon-md text-primary"
+                    ></i>
+                  </div>
+                  <h4 class="f-question">{{ item.question }}</h4>
+                  <p class="f-answer mb-4">{{ item.answer }}</p>
+                </div>
+              }
+            </div>
+          </div>
+          <div class="col-xl-6">
+            <div class="p-2">
+              @for (item of faqSection.slice(4); track $index) {
+                <div class="mb-3">
+                  <div class="faq-icon-box bg-primary-subtle">
+                    <i
+                      [attr.data-feather]="item.icon"
+                      class="fea icon-md text-primary"
+                    ></i>
+                  </div>
+                  <h4 class="f-question">{{ item.question }}</h4>
+                  <p class="f-answer mb-4">{{ item.answer }}</p>
+                </div>
+              }
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

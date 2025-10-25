@@ -1,0 +1,102 @@
+<div class="card overflow-hidden">
+  <div class="card-header">
+    <div class="d-flex align-items-center">
+      <h5 class="card-title text-black mb-0">Product Activity</h5>
+    </div>
+  </div>
+
+  <div class="card-body">
+    <div class="row">
+      <div class="col-xxl-6">
+        <div id="productactivity" class="apex-charts">
+          <apx-chart
+            [series]="productActivity.series!"
+            [chart]="productActivity.chart!"
+            [plotOptions]="productActivity.plotOptions!"
+            [fill]="productActivity.fill!"
+            [stroke]="productActivity.stroke!"
+            [markers]="productActivity.markers!"
+            [yaxis]="productActivity.yaxis!"
+            [colors]="productActivity.colors!"
+            [dataLabels]="productActivity.dataLabels!"
+            [grid]="productActivity.grid!"
+            [xaxis]="productActivity.xaxis!"
+            [legend]="productActivity.legend!"
+          />
+        </div>
+      </div>
+
+      <div class="col-xxl-6 align-self-center">
+        <h3 class="fs-18 fw-semibold text-black mb-3">Data Statistic</h3>
+        <ul class="list-unstyled mb-0">
+          <li class="list-item mb-2 align-self-center">
+            <div
+              class="d-flex align-items-center justify-content-between fs-15"
+            >
+              <div class="">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="20"
+                  height="20"
+                  viewBox="0 0 16 16"
+                  class="me-0"
+                >
+                  <path
+                    fill="#2786f1"
+                    d="M4 8a4 4 0 1 1 8 0a4 4 0 0 1-8 0m4-2.5a2.5 2.5 0 1 0 0 5a2.5 2.5 0 0 0 0-5"
+                  />
+                </svg>
+                <span class="text-black fw-normal">To Be Packed </span>
+              </div>
+              <p class="mb-0 text-muted">157.880</p>
+            </div>
+          </li>
+
+          <li class="list-item mb-2 align-self-center">
+            <div
+              class="d-flex align-items-center justify-content-between fs-15"
+            >
+              <div class="">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="20"
+                  height="20"
+                  viewBox="0 0 16 16"
+                >
+                  <path
+                    fill="#f59440"
+                    d="M4 8a4 4 0 1 1 8 0a4 4 0 0 1-8 0m4-2.5a2.5 2.5 0 1 0 0 5a2.5 2.5 0 0 0 0-5"
+                  />
+                </svg>
+                <span class="text-black fw-normal">Process Delivery </span>
+              </div>
+              <p class="mb-0 text-muted">198.254</p>
+            </div>
+          </li>
+
+          <li class="list-item text-black align-self-center fs-15">
+            <div
+              class="d-flex align-items-center justify-content-between fs-15"
+            >
+              <div class="">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="20"
+                  height="20"
+                  viewBox="0 0 16 16"
+                >
+                  <path
+                    fill="#522c8f"
+                    d="M4 8a4 4 0 1 1 8 0a4 4 0 0 1-8 0m4-2.5a2.5 2.5 0 1 0 0 5a2.5 2.5 0 0 0 0-5"
+                  />
+                </svg>
+                <span class="text-black fw-normal">Delivery Done</span>
+              </div>
+              <p class="mb-0 text-muted">142.278</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,28 @@
+<!-- roles.component.html -->
+<div class="roles-container">
+    <h2 class="title">Roles</h2>
+  
+    <div class="roles-table">
+      <table>
+        <thead>
+          <tr>
+            <th>S.No</th>
+            <th>Role</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr *ngFor="let role of roles; let i = index">
+            <td>{{ i + 1 }}</td>
+            <td>{{ role.name }}</td>
+            <td>
+              <a [routerLink]="['/permissions']" title="Assign Permissions">
+                <i data-feather="settings" class="feather-icon"></i>
+              </a>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+  

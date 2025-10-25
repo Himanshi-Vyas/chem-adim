@@ -1,0 +1,54 @@
+<div class="container">
+    <div class="header">
+      <h2>Manage Permission</h2>
+      <button class="back-btn" (click)="goBack()">← Back</button>
+    </div>
+  
+    <div class="role-select">
+      <label for="role">Role<span class="required">*</span></label>
+      <select id="role" [(ngModel)]="selectedRole">
+        <option value="">Select Role</option>
+        <option *ngFor="let role of roles" [value]="role">{{ role }}</option>
+      </select>
+    </div>
+  
+    <table>
+      <thead>
+        <tr>
+          <th>Section</th>
+          <th>Select All</th>
+          <th>Available Permissions</th>
+        </tr>
+      </thead>
+  
+      <tbody>
+        <tr *ngFor="let section of permissionSections">
+          <td><strong>{{ section.name }}</strong></td>
+          <td>
+            <input
+              type="checkbox"
+              [(ngModel)]="section.selectAll"
+              (change)="toggleSelectAll(section)"
+            />
+            Select All
+          </td>
+          <td class="permissions">
+            <label
+              *ngFor="let perm of section.permissions"
+              class="permission-item"
+            >
+              <input
+                type="checkbox"
+                [checked]="section.selectedPermissions.includes(perm)"
+                (change)="togglePermission(section, perm)"
+              />
+              {{ perm }}
+            </label>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  
+    <button (click)="onSubmit()" class="submit-btn">Submit</button>
+  </div>
+  

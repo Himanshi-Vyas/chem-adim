@@ -1,0 +1,134 @@
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+  }
+  
+  .back-btn {
+    background-color: #0a2b52;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: 0.2s;
+  }
+  
+  .back-btn:hover {
+    background-color: #163f70;
+  }
+  
+  .submit-btn {
+    background-color: #007bff;
+    border: none;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 6px;
+    margin-top: 3rem;
+    cursor: pointer;
+    font-weight: 500;
+  }
+  
+  .submit-btn:hover {
+    background-color: #0056b3;
+  }
+  
+.container {
+    max-width: 1000px;
+    margin: auto;
+    background: #fff;
+    padding: 24px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  }
+  
+  h2 {
+    margin-bottom: 20px;
+    text-align: center;
+  }
+  
+  .role-select {
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  
+  label {
+    font-weight: 500;
+  }
+  
+  .required {
+    color: red;
+  }
+  
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed; /* Ensures equal column widths */
+  }
+  
+  th {
+    text-align: left;
+    background: #f7f7f7;
+    font-weight: 600;
+    padding: 12px;
+  }
+  
+  th,
+  td {
+    border-bottom: 1px solid #e0e0e0;
+    padding: 12px;
+    vertical-align: top;
+  }
+  
+  td:first-child {
+    width: 15%;
+  }
+  
+  td:nth-child(2) {
+    width: 10%;
+    text-align: center;
+  }
+  
+  td:nth-child(3) {
+    width: 75%;
+  }
+  
+  /* Make all permission lists align neatly */
+  .permissions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px 24px;
+    align-items: center;
+    line-height: 1.5;
+  }
+  
+  /* Ensure labels don’t break alignment */
+  .permission-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 14px;
+    white-space: nowrap;
+  }
+  
+  /* Make the row automatically grow if content is longer */
+  tr {
+    vertical-align: top;
+  }
+  
+  select {
+    padding: 6px 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    width: 200px;
+  }
+  
+  button:hover {
+    background-color: #0056b3;
+  }
+  

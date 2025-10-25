@@ -1,0 +1,26 @@
+<div class="card overflow-hidden">
+  <div class="card-header">
+    <div class="d-flex align-items-center">
+      <h5 class="card-title text-black mb-0">Deals Statistics</h5>
+    </div>
+  </div>
+
+  <div class="card-body">
+    <div id="deals-statistics" class="apex-charts">
+      <apx-chart
+        [series]="statistics.series!"
+        [chart]="statistics.chart!"
+        [plotOptions]="statistics.plotOptions!"
+        [fill]="statistics.fill!"
+        [stroke]="statistics.stroke!"
+        [markers]="statistics.markers!"
+        [yaxis]="statistics.yaxis!"
+        [colors]="statistics.colors!"
+        [dataLabels]="statistics.dataLabels!"
+        [grid]="statistics.grid!"
+        [xaxis]="statistics.xaxis!"
+        [legend]="statistics.legend!"
+      />
+    </div>
+  </div>
+</div>
