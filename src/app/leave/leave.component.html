@@ -1,0 +1,58 @@
+<div class="leave-container">
+    <div class="header-section">
+      <h2>Leave</h2>
+      <button class="btn primary" (click)="addLeave()">
+        <i class="fa fa-plus"></i> Add Leave
+      </button>
+    </div>
+  
+    <div class="table-card">
+      <table class="leave-table">
+        <thead>
+          <tr>
+            <th>SL</th>
+            <th>Employee Name</th>
+            <th>Leave Type</th>
+            <th>Start Date</th>
+            <th>End Date</th>
+            <th>Leave Day</th>
+            <th>Status</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+  
+        <tbody>
+          <tr *ngIf="leaves.length === 0">
+            <td colspan="8" class="no-data">No Leave Records to display.</td>
+          </tr>
+  
+          <tr *ngFor="let leave of leaves">
+            <td>{{ leave.sl }}</td>
+            <td>{{ leave.employeeName }}</td>
+            <td>{{ leave.leaveType }}</td>
+            <td>{{ leave.startDate }}</td>
+            <td>{{ leave.endDate }}</td>
+            <td>{{ leave.leaveDays }}</td>
+            <td>
+              <span
+                class="status"
+                [ngClass]="{
+                  approve: leave.status === 'Approve',
+                  reject: leave.status === 'Reject',
+                  pending: leave.status === 'Pending'
+                }"
+              >
+                {{ leave.status }}
+              </span>
+            </td>
+            <td>
+              <button class="btn delete" (click)="deleteLeave(leave.sl)">
+                <i class="fa fa-trash"></i>
+              </button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+  

@@ -1,0 +1,29 @@
+<div class="page-container">
+    <div class="header">
+      <h2>Partner Companies</h2>
+      <button class="btn-gradient" (click)="addPartner()">+ Add Partner</button>
+    </div>
+  
+    <table class="partner-table">
+      <thead>
+        <tr>
+          <th>Partner Name</th>
+          <th>Email</th>
+          <th>Contact</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let partner of partners">
+          <td><a (click)="viewCompanies(partner)" class="partner-link">{{ partner.name }}</a></td>
+          <td>{{ partner.email }}</td>
+          <td>{{ partner.contact }}</td>
+          <td>
+            <button class="btn-small" (click)="editPartner(partner)">Edit</button>
+            <button class="btn-small danger" (click)="deletePartner(partner.id)">Delete</button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  

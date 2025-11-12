@@ -1,0 +1,51 @@
+<div class="attendance-container">
+    <h2 class="page-title">Monthly Attendance</h2>
+  
+    <div class="filter-card">
+      <div class="filter-row">
+        <div class="filter-group">
+          <label>From Date</label>
+          <input type="date" [(ngModel)]="fromDate" />
+        </div>
+  
+        <div class="filter-group">
+          <label>To Date</label>
+          <input type="date" [(ngModel)]="toDate" />
+        </div>
+  
+        <button class="btn primary" (click)="searchAttendance()">Search</button>
+        <button class="btn secondary" (click)="clearFilter()">Clear</button>
+      </div>
+    </div>
+  
+    <div class="table-card">
+      <table class="attendance-table">
+        <thead>
+          <tr>
+            <th>SL</th>
+            <th>Employee Name</th>
+            <th>Punch Details / Date</th>
+            <th>Location In</th>
+            <th>Location Out</th>
+            <th>Worked Hours</th>
+          </tr>
+        </thead>
+  
+        <tbody>
+          <tr *ngIf="filteredAttendances.length === 0">
+            <td colspan="6" class="no-data">No Attendances to display.</td>
+          </tr>
+  
+          <tr *ngFor="let item of filteredAttendances">
+            <td>{{ item.sl }}</td>
+            <td>{{ item.employeeName }}</td>
+            <td>{{ item.punchDetails }}</td>
+            <td>{{ item.locationIn }}</td>
+            <td>{{ item.locationOut }}</td>
+            <td>{{ item.workedHours }}</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+  

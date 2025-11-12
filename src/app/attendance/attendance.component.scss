@@ -1,0 +1,114 @@
+.attendance-container {
+    background: #f9fbff;
+    padding: 20px;
+    border-radius: 12px;
+    font-family: "Inter", sans-serif;
+  }
+  
+  .attendance-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    h2 {
+      color: #0032a0;
+      font-weight: 700;
+    }
+    .btn-primary {
+      background: linear-gradient(90deg, #0047cc, #0069ff);
+      color: white;
+      border: none;
+      border-radius: 8px;
+      padding: 8px 14px;
+    }
+  }
+  
+  .punch-section {
+    margin: 16px 0;
+    display: flex;
+    gap: 10px;
+    .btn-blue {
+      background: linear-gradient(90deg, #0032a0, #0056d2);
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      padding: 8px 16px;
+    }
+  }
+  
+  .attendance-form {
+    background: #fff;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+  }
+  
+  .form-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    align-items: flex-end;
+  }
+  
+  .form-group {
+    flex: 1;
+    min-width: 160px;
+    label {
+      font-weight: 600;
+      margin-bottom: 4px;
+      display: block;
+      color: #0032a0;
+    }
+    input,
+    select {
+      width: 100%;
+      padding: 8px;
+      border-radius: 8px;
+      border: 1px solid #c3cfe2;
+    }
+  }
+  
+  .form-buttons {
+    display: flex;
+    gap: 10px;
+    .btn-blue {
+      background: linear-gradient(90deg, #0032a0, #0056d2);
+      color: white;
+      border-radius: 8px;
+      padding: 8px 16px;
+      border: none;
+    }
+    .btn-outline {
+      background-color: white;
+      color: #0047cc;
+      border: 1px solid #0047cc;
+      border-radius: 8px;
+      padding: 8px 16px;
+    }
+  }
+  
+  .attendance-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    th {
+      background: #e8f0ff;
+      color: #0032a0;
+      padding: 10px;
+      text-align: left;
+    }
+    td {
+      padding: 10px;
+      border-bottom: 1px solid #f0f0f0;
+    }
+    .edit-btn {
+      background: #e8f0ff;
+      color: #0032a0;
+      border: none;
+      border-radius: 8px;
+      padding: 6px 10px;
+    }
+  }
+  

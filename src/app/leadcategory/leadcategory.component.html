@@ -1,0 +1,50 @@
+<div class="lead-category-container">
+    <h2>Create Lead Category</h2>
+  
+    <div class="form-section">
+      <input
+        type="text"
+        placeholder="Enter Lead Type"
+        [(ngModel)]="leadTypeName"
+      />
+  
+      <button class="add-btn" (click)="addLeadType()">
+        {{ editIndex !== null ? 'Update' : 'Add' }}
+      </button>
+  
+      <button
+        class="cancel-btn"
+        *ngIf="editIndex !== null"
+        (click)="cancelEdit()"
+      >
+        Cancel
+      </button>
+    </div>
+  
+    <div class="list-section" *ngIf="leadTypes.length > 0; else noData">
+      <table>
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Lead Type</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr *ngFor="let type of leadTypes; index as i">
+            <td>{{ i + 1 }}</td>
+            <td>{{ type }}</td>
+            <td>
+              <button class="edit" (click)="editLeadType(i)">Edit</button>
+              <button class="delete" (click)="deleteLeadType(i)">Delete</button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  
+    <ng-template #noData>
+      <p class="no-data">No lead types added yet.</p>
+    </ng-template>
+  </div>
+  

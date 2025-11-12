@@ -1,0 +1,41 @@
+<div class="product-container">
+    <h2>Product Info Table</h2>
+    <div class="btn-group justify-between"> 
+        <button class="add-btn" (click)="addProduct()">Add Product</button>
+        <button class="back-btn" style="margin-left: 43rem;" (click)="goBack()">← Back</button>
+      </div>
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Name</th>
+          <th>Category</th>
+          <th>Price (₹)</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let product of products">
+          <td>{{ product.id }}</td>
+          <td>
+            <input *ngIf="product.isEdit" [(ngModel)]="product.name" />
+            <span *ngIf="!product.isEdit">{{ product.name }}</span>
+          </td>
+          <td>
+            <input *ngIf="product.isEdit" [(ngModel)]="product.category" />
+            <span *ngIf="!product.isEdit">{{ product.category }}</span>
+          </td>
+          <td>
+            <input *ngIf="product.isEdit" type="number" [(ngModel)]="product.price" />
+            <span *ngIf="!product.isEdit">{{ product.price }}</span>
+          </td>
+          <td>
+            <button class="edit" *ngIf="!product.isEdit" (click)="editProduct(product)">Edit</button>
+            <button class="save" *ngIf="product.isEdit" (click)="saveProduct(product)">Save</button>
+            <button class="delete" (click)="deleteProduct(product)">Delete</button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  

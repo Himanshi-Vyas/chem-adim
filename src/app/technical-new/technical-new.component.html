@@ -1,0 +1,54 @@
+<h2 class="page-title">Technical-New</h2>
+
+<!-- Card Tabs Grid -->
+<div class="tab-card-grid">
+  <div
+  *ngFor="let tab of tabs"
+  (click)="selectTab(tab.name, tab.route)"
+  [ngClass]="{ 'active-card': tab.name === selectedTab }"
+  class="tab-card"
+>
+  <div class="tab-content">
+    <i [class]="tab.icon + ' tab-icon'"></i>
+    <span class="tab-title">{{ tab.name }}</span>
+  </div>
+</div>
+
+</div>
+
+<!-- Table -->
+<!-- <div class="table-container">
+  <button class="add-btn" (click)="addNewRow()">Add New Field</button>
+
+  <table class="table table-bordered table-striped">
+    <thead class="table-dark">
+      <tr>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Phone</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let row of tableData">
+        <td>
+          <input *ngIf="row.isEdit" [(ngModel)]="row.name" class="form-control" />
+          <span *ngIf="!row.isEdit">{{ row.name }}</span>
+        </td>
+        <td>
+          <input *ngIf="row.isEdit" [(ngModel)]="row.email" class="form-control" />
+          <span *ngIf="!row.isEdit">{{ row.email }}</span>
+        </td>
+        <td>
+          <input *ngIf="row.isEdit" [(ngModel)]="row.phone" class="form-control" />
+          <span *ngIf="!row.isEdit">{{ row.phone }}</span>
+        </td>
+        <td>
+          <button *ngIf="!row.isEdit" class="btn btn-sm btn-warning me-2" (click)="editRow(row)">Edit</button>
+          <button *ngIf="row.isEdit" class="btn btn-sm btn-success me-2" (click)="saveRow(row)">Save</button>
+          <button class="btn btn-sm btn-danger" (click)="deleteRow(row)">Delete</button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div> -->

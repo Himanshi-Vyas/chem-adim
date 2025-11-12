@@ -3,7 +3,7 @@
   "version": 1,
   "newProjectRoot": "projects",
   "projects": {
-    "silva-angular": {
+    "Admin-ChemRobotics": {
       "projectType": "application",
       "schematics": {
         "@schematics/angular:component": {
@@ -17,7 +17,7 @@
         "build": {
           "builder": "@angular-devkit/build-angular:application",
           "options": {
-            "outputPath": "dist/silva-angular",
+            "outputPath": "dist/Admin-ChemRobotics",
             "index": "src/index.html",
             "browser": "src/main.ts",
             "polyfills": [
@@ -32,7 +32,8 @@
               }
             ],
             "styles": [
-              "src/styles.scss"
+              "src/styles.scss",
+              "node_modules/@fortawesome/fontawesome-free/css/all.min.css"
             ],
             "scripts": [
               "node_modules/feather-icons/dist/feather.min.js"
@@ -90,10 +91,10 @@
           "builder": "@angular-devkit/build-angular:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "silva-angular:build:production"
+              "buildTarget": "Admin-ChemRobotics:build:production"
             },
             "development": {
-              "buildTarget": "silva-angular:build:development"
+              "buildTarget": "Admin-ChemRobotics:build:development"
             }
           },
           "defaultConfiguration": "development"
@@ -116,7 +117,8 @@
               }
             ],
             "styles": [
-              "src/styles.scss"
+              "src/styles.scss",
+              "node_modules/@fortawesome/fontawesome-free/css/all.min.css"
             ],
             "scripts": []
           }

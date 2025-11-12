@@ -1,0 +1,79 @@
+<div class="attendance-container">
+    <div class="attendance-header">
+      <h2>Attendance</h2>
+      <button class="btn-primary">+ Add Additional Work</button>
+    </div>
+  
+    <div class="punch-section">
+      <button class="btn-blue" (click)="punchIn()">Punch In</button>
+      <button class="btn-blue" (click)="punchOut()">Punch Out</button>
+    </div>
+  
+    <div class="attendance-form">
+      <div class="form-row">
+        <div class="form-group">
+          <label>Employee Name*</label>
+          <input type="text" [value]="currentUser" readonly />
+        </div>
+  
+        <div class="form-group">
+          <label>Punch Time*</label>
+          <input type="text" [value]="punchTime" readonly />
+        </div>
+  
+        <div class="form-group">
+          <label>User</label>
+          <select [(ngModel)]="selectedUser">
+            <option value="">Select User</option>
+            <option *ngFor="let emp of employees" [value]="emp">{{ emp }}</option>
+          </select>
+        </div>
+  
+        <div class="form-group">
+          <label>Date From</label>
+          <input type="date" [(ngModel)]="dateFrom" />
+        </div>
+  
+        <div class="form-group">
+          <label>Date To</label>
+          <input type="date" [(ngModel)]="dateTo" />
+        </div>
+  
+        <div class="form-buttons">
+          <button class="btn-blue" (click)="search()">Search</button>
+          <button class="btn-outline" (click)="refresh()">Refresh</button>
+        </div>
+      </div>
+    </div>
+  
+    <table class="attendance-table">
+      <thead>
+        <tr>
+          <th>SL</th>
+          <th>Employee Name</th>
+          <th>Punch Details / Date</th>
+          <th>Location In</th>
+          <th>Location Out</th>
+          <th>Worked Hours</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let record of attendanceData">
+          <td>{{ record.id }}</td>
+          <td>{{ record.employeeName }}</td>
+          <td>
+            <strong>Time In:</strong> {{ record.punchIn }}<br />
+            <strong>Time Out:</strong> {{ record.punchOut }}
+          </td>
+          <td>{{ record.locationIn }}</td>
+          <td>{{ record.locationOut }}</td>
+          <td>{{ record.workedHours }}</td>
+          <td>
+            <button class="edit-btn"><i class="fa fa-edit"></i></button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  

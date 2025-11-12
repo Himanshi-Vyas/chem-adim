@@ -1,0 +1,86 @@
+.lead-category-container {
+    background: #f9fafb;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    margin: 1rem;
+  }
+  
+  h2 {
+    text-align: start;
+    color: #0032a0;
+    margin-bottom: 20px;
+  }
+  
+  .form-section {
+    display: flex;
+    gap: 10px;
+    justify-content: flex-start; /* 👈 changed from center to start */
+    align-items: center;
+    flex-wrap: wrap; /* 👈 ensures cancel button doesn't overflow */
+    margin-bottom: 20px;
+  }
+  
+  input {
+    flex: 1;
+    padding: 8px 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    outline: none;
+  }
+  
+  .add-btn,
+  .cancel-btn {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+  }
+  
+  .add-btn {
+    background: linear-gradient(90deg, #0032a0, #1e90ff);
+    color: #fff;
+  }
+  
+  .cancel-btn {
+    background: linear-gradient(90deg, #ff5252, #ff1744);
+    color: #fff;
+  }
+  
+  table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  
+  th,
+  td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #e2e8f0;
+  }
+  
+  .edit {
+    background: #2196f3;
+    color: #fff;
+    border: none;
+    padding: 6px 10px;
+    margin-right: 8px;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+  
+  .delete {
+    background: #e53935;
+    color: #fff;
+    border: none;
+    padding: 6px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+  
+  .no-data {
+    text-align: center;
+    color: #999;
+  }
+  

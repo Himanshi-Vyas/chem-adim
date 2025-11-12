@@ -1,0 +1,36 @@
+<div class="leave-type-container">
+    <div class="header">
+      <h2>Leave Type</h2>
+      <button class="add-btn" (click)="addLeaveType()">
+        <i class="fa-solid fa-plus"></i> Add Leave Type
+      </button>
+    </div>
+  
+    <div class="table-card">
+      <table>
+        <thead>
+          <tr>
+            <th>SL</th>
+            <th>Leave Name</th>
+            <th>Total Days</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr *ngFor="let leave of leaveTypes; let i = index">
+            <td>{{ i + 1 }}</td>
+            <td>{{ leave.leaveName }}</td>
+            <td>{{ leave.totalDays }}</td>
+            <td>
+              <button class="edit-btn" (click)="editLeaveType(leave)">
+                <i class="fa-solid fa-pen-to-square"></i>
+              </button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  
+    <footer>© 2025 Designed by Himanshi</footer>
+  </div>
+  

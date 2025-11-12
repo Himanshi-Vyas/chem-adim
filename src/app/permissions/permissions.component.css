@@ -37,9 +37,9 @@
   
 .container {
     max-width: 1000px;
-    margin: auto;
+    margin: 2rem 0;
     background: #fff;
-    padding: 24px;
+    padding: 2rem 3rem;
     border-radius: 12px;
     box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
     font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;

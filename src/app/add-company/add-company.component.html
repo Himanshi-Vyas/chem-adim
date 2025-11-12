@@ -1,0 +1,62 @@
+<div class="container mt-4">
+    <h2 class="text-center mb-3">Add New Company</h2>
+  
+    <form (ngSubmit)="onSubmit()">
+      <div class="row">
+        <div class="col-md-6 mb-3">
+          <label>Company Name</label>
+          <input type="text" [(ngModel)]="company.companyName" name="companyName" class="form-control" required />
+        </div>
+  
+        <div class="col-md-6 mb-3">
+          <label>Registration Number</label>
+          <input type="text" [(ngModel)]="company.registrationNumber" name="registrationNumber" class="form-control" />
+        </div>
+  
+        <div class="col-md-6 mb-3">
+          <label>Contact Person</label>
+          <input type="text" [(ngModel)]="company.contactPerson" name="contactPerson" class="form-control" />
+        </div>
+  
+        <div class="col-md-6 mb-3">
+          <label>Contact Number</label>
+          <input type="text" [(ngModel)]="company.contactNumber" name="contactNumber" class="form-control" />
+        </div>
+  
+        <div class="col-md-6 mb-3">
+          <label>Email</label>
+          <input type="email" [(ngModel)]="company.email" name="email" class="form-control" />
+        </div>
+  
+        <div class="col-md-6 mb-3">
+          <label>GST Number</label>
+          <input type="text" [(ngModel)]="company.gstNumber" name="gstNumber" class="form-control" />
+        </div>
+  
+        <div class="col-md-6 mb-3">
+          <label>PAN Number</label>
+          <input type="text" [(ngModel)]="company.panNumber" name="panNumber" class="form-control" />
+        </div>
+  
+        <div class="col-md-6 mb-3">
+          <label>Website</label>
+          <input type="text" [(ngModel)]="company.website" name="website" class="form-control" />
+        </div>
+  
+        <div class="col-md-6 mb-3">
+          <label>Location</label>
+          <input type="text" [(ngModel)]="company.location" name="location" class="form-control" />
+        </div>
+  
+        <div class="col-md-12 mb-3">
+          <label>Address</label>
+          <textarea [(ngModel)]="company.address" name="address" rows="2" class="form-control"></textarea>
+        </div>
+      </div>
+  
+      <div class="text-center">
+        <button class="btn btn-primary px-4">Save Company</button>
+      </div>
+    </form>
+  </div>
+  

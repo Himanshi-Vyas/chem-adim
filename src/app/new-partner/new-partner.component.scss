@@ -1,0 +1,68 @@
+.page-container {
+    padding: 24px;
+    background: #f4faff;
+    min-height: 100vh;
+  }
+  
+  h2 {
+    color: #004aad;
+    margin-bottom: 20px;
+  }
+  .header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+  }
+  form {
+    background: #d6eefe;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 2px 6px rgba(0,0,0,0.1);
+  }
+  
+  label {
+    display: block;
+    margin-bottom: 6px;
+    color: #004aad;
+    font-weight: 500;
+  }
+  
+  input {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 14px;
+    border: 1px solid #cce0ff;
+    border-radius: 6px;
+  }
+  
+  .btn-group {
+    display: flex;
+    gap: 10px;
+  }
+  
+  .save-btn {
+    background: linear-gradient(90deg, #007bff, #00b4d8);
+    border: none;
+    color: white;
+    padding: 8px 14px;
+    border-radius: 6px;
+    margin: 1rem;
+  }
+  
+  .cancel-btn {
+    background: linear-gradient(90deg, #ff4b5c, #ff7b7b);
+    border: none;
+    color: white;
+    padding: 8px 14px;
+    border-radius: 6px;
+  }
+  .back-btn{
+    background: linear-gradient(90deg, #7ea9ce, #398fe5);
+    border: none;
+    color: white;
+    padding: 8px 14px;
+    border-radius: 6px;
+    margin: 1rem;
+  }
+  

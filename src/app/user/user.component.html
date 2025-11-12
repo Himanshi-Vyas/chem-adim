@@ -1,0 +1,132 @@
+<div class="user-container">
+  <!-- Header -->
+  <div class="header-actions flex justify-between items-center mb-4">
+    <h2 class="text-xl font-semibold text-[#0032A0]">User Management</h2>
+    <button (click)="addUser()" class="add-btn ">+ Add New User</button>
+  </div>
+
+  <!-- User List -->
+  <div class="list-section" *ngIf="users.length > 0; else noData">
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Name</th>
+          <th>Email</th>
+          <th>Role</th>
+          <th>Status</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let user of users; index as i">
+          <td>{{ i + 1 }}</td>
+          <td>{{ user.name }}</td>
+          <td>{{ user.email }}</td>
+          <td>{{ user.role }}</td>
+          <td>
+            <label class="switch">
+              <input type="checkbox" [(ngModel)]="user.active" />
+              <span class="slider round"></span>
+            </label>
+            <span
+              class="status-text"
+              [ngClass]="{ active: user.active, deactive: !user.active }"
+            >
+              {{ user.active ? 'Active' : 'Deactive' }}
+            </span>
+          </td>
+          <td class="action-btns">
+            <button class="edit-btn" (click)="openEditModal(user)">
+              <i class="fa-solid fa-pen"></i>
+            </button>
+            <button class="view-btn" (click)="openViewModal(user)">
+              <i class="fa-solid fa-eye"></i>
+            </button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- No Data -->
+  <ng-template #noData>
+    <p class="no-data">No users available.</p>
+  </ng-template>
+
+  <!-- View Modal -->
+  <!-- View Modal -->
+<div class="modal" *ngIf="showViewModal">
+  <div class="modal-content">
+    <h3>User Details</h3>
+
+    <div class="grid grid-cols-2 gap-4">
+      <p><strong>Name:</strong> {{ selectedUser?.name }}</p>
+      <p><strong>Email:</strong> {{ selectedUser?.email }}</p>
+      <p><strong>Mobile:</strong> {{ selectedUser?.mobile }}</p>
+      <p><strong>Password:</strong> {{ selectedUser?.password }}</p>
+      <p><strong>DOB:</strong> {{ selectedUser?.dob }}</p>
+      <p><strong>Role:</strong> {{ selectedUser?.role }}</p>
+      <p><strong>Designation:</strong> {{ selectedUser?.designation }}</p>
+      <p><strong>State:</strong> {{ selectedUser?.state }}</p>
+      <p><strong>District:</strong> {{ selectedUser?.district }}</p>
+      <p><strong>Village/City:</strong> {{ selectedUser?.village }}</p>
+      <p><strong>Address:</strong> {{ selectedUser?.address }}</p>
+      <p>
+        <strong>Status:</strong>
+        <span [ngClass]="{ active: selectedUser?.active, deactive: !selectedUser?.active }">
+          {{ selectedUser?.active ? 'Active' : 'Deactive' }}
+        </span>
+      </p>
+    </div>
+
+    <div *ngIf="selectedUser?.imageFiles?.length">
+      <strong>Uploaded Images:</strong>
+      <div class="file-preview">
+        <img *ngFor="let img of selectedUser?.imageFiles" [src]="img" alt="User Image" class="preview-img" />
+
+      </div>
+    </div>
+
+    <div *ngIf="selectedUser?.pdfFiles?.length">
+      <strong>Uploaded PDFs:</strong>
+      <ul>
+        <li *ngFor="let pdf of selectedUser?.pdfFiles">
+          <a [href]="pdf" target="_blank">{{ pdf.split('/').pop() }}</a>
+        </li>
+               
+      </ul>
+    </div>
+
+    <button (click)="closeModal()" class="close-btn">Close</button>
+  </div>
+</div>
+
+
+  <!-- Edit Modal -->
+  <div class="modal" *ngIf="showEditModal && selectedUser">
+    <div class="modal-content">
+      <h3>Edit User</h3>
+
+      <label>Name:</label>
+      <input [(ngModel)]="selectedUser.name" type="text" />
+
+      <label>Email:</label>
+      <input [(ngModel)]="selectedUser.email" type="email" />
+
+      <label>Role:</label>
+      <input [(ngModel)]="selectedUser.role" type="text" />
+
+      <label>Status:</label>
+      <select [(ngModel)]="selectedUser.active">
+        <option [value]="true">Active</option>
+        <option [value]="false">Inactive</option>
+      </select>
+
+      <div class="modal-actions">
+        <button class="save-btn" (click)="saveUser()">Save</button>
+        <button class="close-btn" (click)="closeModal()">Cancel</button>
+      </div>
+    </div>
+  </div>
+</div>

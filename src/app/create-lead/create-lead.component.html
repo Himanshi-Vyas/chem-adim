@@ -1,0 +1,77 @@
+<div class="lead-container">
+  <mat-card class="lead-card">
+    <div class="header">
+      <h2 class="title">Create New Lead</h2>
+    </div>
+
+    <form [formGroup]="leadForm" (ngSubmit)="onSubmit()" class="lead-form">
+      <div class="form-row">
+        <mat-form-field appearance="outline" class="form-field">
+          <mat-label>Name</mat-label>
+          <input matInput formControlName="name" placeholder="Enter Name" />
+        </mat-form-field>
+
+        <mat-form-field appearance="outline" class="form-field">
+          <mat-label>Company Name</mat-label>
+          <input matInput formControlName="company" placeholder="Enter Company Name" />
+        </mat-form-field>
+      </div>
+
+      <div class="form-row">
+        <mat-form-field appearance="outline" class="form-field">
+          <mat-label>Assign To</mat-label>
+          <mat-select formControlName="assignTo">
+            <mat-option *ngFor="let user of assignedUsers" [value]="user">{{ user }}</mat-option>
+          </mat-select>
+        </mat-form-field>
+
+        <mat-form-field appearance="outline" class="form-field">
+          <mat-label>Lead Source</mat-label>
+          <mat-select formControlName="source">
+            <mat-option *ngFor="let s of leadSources" [value]="s">{{ s }}</mat-option>
+          </mat-select>
+        </mat-form-field>
+      </div>
+
+      <h3 class="section-title">Contact Information</h3>
+
+      <div class="form-row">
+        <mat-form-field appearance="outline" class="form-field">
+          <mat-label>Country</mat-label>
+          <mat-select formControlName="country">
+            <mat-option *ngFor="let c of countries" [value]="c">{{ c }}</mat-option>
+          </mat-select>
+        </mat-form-field>
+
+        <mat-form-field appearance="outline" class="form-field">
+          <mat-label>Contact Number</mat-label>
+          <input matInput formControlName="phone" placeholder="Enter Phone Number" />
+        </mat-form-field>
+      </div>
+
+      <div class="form-row">
+        <mat-form-field appearance="outline" class="form-field">
+          <mat-label>Additional Number</mat-label>
+          <input matInput formControlName="altPhone" placeholder="Enter Additional Number" />
+        </mat-form-field>
+
+        <mat-form-field appearance="outline" class="form-field">
+          <mat-label>Email</mat-label>
+          <input matInput formControlName="email" placeholder="Enter Email" />
+        </mat-form-field>
+      </div>
+
+      <h3 class="section-title">Additional Information</h3>
+
+      <mat-form-field appearance="outline" class="form-field full-width">
+        <mat-label>Description</mat-label>
+        <textarea matInput rows="3" formControlName="remarks" placeholder="Write Something"></textarea>
+      </mat-form-field>
+
+      <div class="button-container">
+        <button mat-raised-button color="primary" type="submit" class="button">Submit</button>
+        <button mat-stroked-button color="accent" type="button" (click)="leadForm.reset()" class="button">Clear</button>
+      </div>
+    </form>
+  </mat-card>
+</div>

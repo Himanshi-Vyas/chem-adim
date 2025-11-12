@@ -1,0 +1,26 @@
+<div class="page-container">
+    <div class="header">
+      <h2>Companies under Partner #{{ partnerId }}</h2>
+      <button class="add-btn" (click)="addCompany()">+ Add Company</button>
+    </div>
+  
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Location</th>
+          <th>Employees</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let company of companies">
+          <td>{{ company.name }}</td>
+          <td>{{ company.location }}</td>
+          <td>{{ company.employees }}</td>
+        </tr>
+      </tbody>
+    </table>
+  
+    <button class="back-btn" (click)="goBack()">← Back to Partners</button>
+  </div>
+  

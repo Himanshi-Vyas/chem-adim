@@ -1,24 +1,26 @@
 import { Component } from '@angular/core'
 import { BreadcrumbComponent } from '../../../components/breadcrumb/breadcrumb.component'
 import { NgbNavModule } from '@ng-bootstrap/ng-bootstrap'
-import { AboutComponent } from './components/about/about.component'
-import { WorkComponent } from './components/work/work.component'
-import { EducationComponent } from './components/education/education.component'
-import { SettingComponent } from './components/setting/setting.component'
-import { FriendsComponent } from './components/friends/friends.component'
 
 @Component({
     selector: 'app-profile',
     imports: [
         BreadcrumbComponent,
         NgbNavModule,
-        AboutComponent,
-        WorkComponent,
-        EducationComponent,
-        SettingComponent,
-        FriendsComponent,
     ],
     templateUrl: './profile.component.html',
     styles: ``
 })
-export class ProfileComponent {}
+export class ProfileComponent {
+    employee = {
+        id: 'EMP1024',
+        name: 'John Smith',
+        email: 'john.smith@company.com',
+        phone: '+91 98765 43210',
+        designation: 'Software Engineer',
+        department: 'IT Department',
+        joiningDate: '12 Jan 2022',
+        role: 'Full Stack Developer',
+        manager: 'Jane Doe'
+      };
+}
